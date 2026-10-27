@@ -8,7 +8,9 @@
     "resources": "Resources",
     "contact": "Contact",
     "login": "Log in",
-    "bookDemo": "Book a call"
+    "bookDemo": "Book a call",
+    "digitalTwins": "Digital twins",
+    "capabilities": "Capabilities"
   },
   "hero": {
     "title": "Sovereign Intelligence",
@@ -20,46 +22,346 @@
   },
   "trust": {
     "ariaLabel": "Why teams choose Xarka",
-    "heading": "Built for sovereignty, security, and defensibility",
-    "subtitle": "Xarka delivers enterprise AI infrastructure and production-ready legal platforms for organizations that cannot compromise on data control, compliance, or long-term ownership.",
+    "heading": "Digital twins, Vision AI and multi‑agent systems, on infrastructure you control",
+    "subtitle": "Xarka builds AI that sees, simulates and acts on its own model stack, deployed in your environment so your data, models and IP stay under your control.",
     "label": "Trusted by teams building with Xarka",
     "logosAlt": "Partner and client logos"
   },
-  "about": {
-    "sectionLabel": "Platform",
-    "heading": "Three ways to deploy enterprise AI",
-    "subtitle": "From API access to fully owned on-premise infrastructure—choose the engagement model that matches your scale, compliance requirements, and operational maturity.",
-    "keyHighlights": "Capabilities",
-    "inference": {
-      "title": "Inference",
-      "def": "LLM API access",
-      "desc": "Connect to Xarka's proprietary model stack through a secure API. Scale usage without managing infrastructure, training pipelines, or model operations.",
-      "f1": "Low-latency endpoints for production applications.",
-      "f2": "Sovereign data handling aligned with jurisdictional requirements.",
-      "f3": "Direct integration via REST and gRPC interfaces.",
-      "f4": "Usage-based pricing with no upfront commitment."
+  "digitalTwin": {
+    "sectionLabel": "Where we lead",
+    "heading": "Digital twins of the places that matter",
+    "subtitle": "A live model of your site, fed by its own cameras, sensors and control systems. Test a change, rehearse an emergency or catch a failure early in the twin, where mistakes cost nothing, then act on the real site with the outcome already known.",
+    "previewTitle": "Interactive 3D digital twin preview",
+    "previewLabel": "Live 3D preview",
+    "previewLoading": "Building the twin…",
+    "previewCta": "Explore in 3D",
+    "previewHint": "Drag to orbit, scroll to zoom",
+    "bar": {
+      "overview": {
+        "label": "Overview",
+        "desc": "Demo gas processing site built on Xarka’s twin engine"
+      },
+      "sensors": {
+        "label": "Live sensors",
+        "desc": "Pressure, level, vibration and gas readings streamed from the field onto every asset."
+      },
+      "vision": {
+        "label": "Vision AI",
+        "desc": "CCTV analytics check PPE and unsafe acts in real time, with no extra hardware."
+      },
+      "gas": {
+        "label": "Gas leak",
+        "desc": "Detect a leak, model the plume with live wind and clear the exclusion zone in seconds."
+      },
+      "fire": {
+        "label": "Fire response",
+        "desc": "Fire seen on camera, deluge triggered and the crew guided to the muster point."
+      },
+      "maintenance": {
+        "label": "Predictive maintenance",
+        "desc": "Rotating equipment health forecast days before a failure."
+      },
+      "permits": {
+        "label": "Permit-to-work",
+        "desc": "Every active permit and isolation shown where the work is happening."
+      }
     },
-    "paas": {
-      "title": "PaaS",
-      "def": "Productivity as a Service",
-      "desc": "Purpose-built agentic workflows for defined business outcomes. We design, deploy, monitor, and optimize—so your teams focus on results, not operations.",
-      "f1": "Workflows mapped to your processes and governance model.",
-      "f2": "Managed deployment with enterprise SLAs.",
-      "f3": "Continuous monitoring and proactive incident response.",
-      "f4": "Ongoing optimization as requirements evolve."
+    "fx": {
+      "helmet": "helmet",
+      "noHelmet": "no helmet",
+      "camera": "CCTV · Vision AI",
+      "leak": "H₂S leak detected · 48 ppm",
+      "zone": "Exclusion zone",
+      "fire": "Tank fire · detected in 2 s",
+      "deluge": "Deluge on",
+      "muster": "Muster point · 38/38 safe",
+      "risk": "Expander K-301 · bearing wear · 78% failure risk in 9 days",
+      "healthy": "Dryer D-302 · healthy",
+      "hot": "Hot work permit · active",
+      "confined": "Confined space · gas test OK",
+      "isolation": "Electrical isolation · LOTO",
+      "unitGsu": "Gas sweetening unit",
+      "unitTanks": "Tank farm",
+      "unitPower": "Control room · switchyard · flare",
+      "unitLpg": "LPG recovery unit",
+      "unitSpheres": "LPG spheres",
+      "unitCooling": "Cooling towers",
+      "road": "Main road",
+      "route": "Evacuation route · upwind"
     },
-    "bot": {
-      "title": "BOT",
-      "def": "Build · Operate · Transfer",
-      "desc": "Full-stack AI infrastructure deployed within your environment. We build and operate until handover—then your team owns models, data, and IP entirely.",
-      "f1": "On-premise deployment within your security perimeter.",
-      "f2": "Complete IP ownership of models, datasets, and workflows.",
-      "f3": "Structured knowledge transfer for your engineering teams.",
-      "f4": "No ongoing vendor dependency after transfer."
-    }
+    "cases": {
+      "title": "Twins in action",
+      "crowd": {
+        "label": "Crowd safety",
+        "title": "Show-night congestion at a concert arena",
+        "desc": "The main concert arena of a large festival park on a show night, with the twin’s crowd live. Our crowd analytics map where the crowd is densest, count everyone in view frame by frame, and flag the front-of-stage pit the moment it fills past its safe limit.",
+        "cam": "Cam 07 · live",
+        "total": "People in view",
+        "pit": "Front-of-stage pit",
+        "high": "over safe limit",
+        "low": "Low",
+        "dense": "Dense"
+      },
+      "welding": {
+        "label": "Manufacturing",
+        "title": "Vision-corrected robotic welding",
+        "desc": "A camera finds the real weld joint on every part and the robot re-targets before it welds. Built, trained and validated entirely in a simulated cell in NVIDIA Isaac Sim.",
+        "zoomLabel": "Seam tracking · zoom",
+        "accuracy": "Torch on the seam",
+        "seam": "SEAM",
+        "arc": "ARC",
+        "tracking": "Tracking the seam"
+      },
+      "solar": {
+        "label": "Solar cell manufacturing",
+        "title": "A TOPCon solar cell plant, run from its twin",
+        "desc": "All 407 process tools, 11 lines and 137 cameras of the plant in one live model. Machine health turns a drifting pump into a planned TPM job before it stops a line, and vision AI checks gowning and PPE on every camera, logging each violation with its zone, time and footage.",
+        "cam": "CAM-L1-045 · PECVD bay",
+        "healthView": "Machine health · cut-away",
+        "flag": "No mask or hood · flagged and logged",
+        "legend": {
+          "ok": "Healthy",
+          "watch": "Watch",
+          "risk": "At risk",
+          "pm": "PM"
+        },
+        "dashboards": "Plant dashboards",
+        "kpi": {
+          "oee": "Plant OEE",
+          "compliance": "PPE compliance",
+          "events": "Events this shift",
+          "open": "Open now",
+          "pmComp": "PM compliance"
+        },
+        "oeeByLine": "OEE by line",
+        "atRisk": "Predicted failures",
+        "health": "Health",
+        "rul": "RUL",
+        "days": "{{n}} days",
+        "byType": "Events by type",
+        "type": {
+          "gown": "Gowning",
+          "chem": "Chemical PPE",
+          "zone": "Restricted area",
+          "tailgate": "Tailgating",
+          "run": "Running"
+        },
+        "kind": {
+          "health": "Health"
+        },
+        "simulated": "Simulated plant data",
+        "tab": {
+          "fleet": "TPM",
+          "tool": "Tool",
+          "wo": "Work order",
+          "hse": "HSE"
+        },
+        "hud": {
+          "crit": "L05-PEF-02 · machine health",
+          "pm": "L05-PEF-02 · planned maintenance",
+          "cam2": "CAM-L1-032 · wet bench"
+        },
+        "flagCrit": "Dry pump failing · predicted 2 days out",
+        "flagPm": "Pump swap in progress · line 5 changeover",
+        "flag2": "No face shield at the wet bench · flagged and logged",
+        "tool": {
+          "vib": "Vibration",
+          "vibUnit": "mm/s",
+          "limit": "Limit",
+          "fdc": "FDC: pump vibration past its limit",
+          "pred": "Bearing wear: failure predicted in 2 days",
+          "spare": "Spare dry pump reserved at stores",
+          "window": "Swap before failure",
+          "now": "now"
+        },
+        "wo": {
+          "title": "Dry pump swap, L05-PEF-02",
+          "steps": {
+            "predicted": "Failure predicted by the twin",
+            "spare": "Spare pump reserved",
+            "slot": "Slotted into the line 5 changeover",
+            "approved": "Approved by maintenance",
+            "swap": "Pump swap",
+            "back": "Tool back in production"
+          },
+          "forecast": "Maintenance, next 14 days",
+          "fPlanned": "Planned",
+          "fPredicted": "Predicted",
+          "done": "Completed",
+          "eta": "ETA {{t}}",
+          "downtime": "Downtime",
+          "runToFail": "Run to failure",
+          "today": "Today"
+        },
+        "fleet": {
+          "mix": "Tool health · {{n}} tools",
+          "target": "Target {{n}}%"
+        },
+        "hse": {
+          "clear": "All clear",
+          "clearNote": "No open violations on any camera",
+          "closedN": "{{n}} closed",
+          "conf": "Confidence",
+          "notified": "Supervisor notified",
+          "clip": "Clip saved",
+          "rule": {
+            "gown": "No mask or hood",
+            "shield": "No face shield at a wet bench"
+          },
+          "gownZone": "PECVD bay · line 1",
+          "shieldZone": "Wet bench · line 1"
+        }
+      },
+      "vikshan": {
+        "label": "Defence · 360° vision",
+        "title": "VIKSHAN-360: all-round vision for armoured vehicles",
+        "desc": "Day and thermal cameras around the vehicle, fused on an edge unit. People, vehicles, drones and obstacles are detected, ranged and placed on one 360° picture for the commander, with no blind arc. Shown in simulation.",
+        "mode": {
+          "cov": "Coverage · 360°",
+          "day": "Day camera · detection",
+          "ir": "Thermal · detection"
+        },
+        "contacts": "Contacts"
+      },
+      "port": {
+        "label": "Ports · container tracking",
+        "title": "A port twin that follows every container off the ship",
+        "desc": "Cameras on the quay cranes follow each container from the vessel to the truck below. Vision reads its number and checks the seal and the box for damage, and every move lands in the twin’s yard plan as it happens.",
+        "cam": "STS crane 04 · quay camera",
+        "tally": "Crane tally",
+        "size": "Size · type",
+        "seal": "Seal",
+        "sealOk": "Intact",
+        "damage": "Damage",
+        "damageNone": "None detected",
+        "move": "Move",
+        "moveV": "Discharge · bay 14",
+        "lifting": "In the lift",
+        "logged": "Logged to the yard plan"
+      }
+    },
+    "features": [
+      {
+        "title": "Live data sync",
+        "desc": "IoT, DCS and SCADA feeds keep the twin in step with the real site."
+      },
+      {
+        "title": "Vision AI built in",
+        "desc": "Every camera becomes a sensor for fire, gas, PPE and crowd analytics."
+      },
+      {
+        "title": "Simulate before you act",
+        "desc": "Run incidents, drills and what-if scenarios safely in the twin."
+      },
+      {
+        "title": "Runs on your premises",
+        "desc": "Deployed on our sovereign stack, inside your security perimeter."
+      }
+    ],
+    "typesTitle": "Where we deploy twins",
+    "types": {
+      "industrial": {
+        "title": "Industrial plants & safety inspection",
+        "points": [
+          "Safety inspections and permit-to-work",
+          "Gas leak and fire scenario simulation",
+          "PPE and unsafe-act detection on CCTV"
+        ]
+      },
+      "manufacturing": {
+        "title": "Manufacturing",
+        "points": [
+          "Line and machine monitoring",
+          "Predictive maintenance",
+          "Throughput and quality analytics"
+        ]
+      },
+      "crowd": {
+        "title": "Crowd safety",
+        "points": [
+          "Live crowd density and flow",
+          "Evacuation and route planning",
+          "Incident detection and response"
+        ]
+      },
+      "more": {
+        "title": "Infrastructure & more",
+        "points": [
+          "Asset and energy monitoring",
+          "Access and perimeter security",
+          "Custom twins on request"
+        ]
+      }
+    },
+    "chapter": "Digital twins"
+  },
+  "capabilities": {
+    "sectionLabel": "Capabilities",
+    "heading": "One sovereign AI stack, many ways to put it to work",
+    "subtitle": "Every capability runs on Xarka’s own models and can be deployed in your environment.",
+    "items": {
+      "vision": {
+        "title": "Vision AI",
+        "desc": "Computer vision that turns existing cameras into real-time detectors for safety, quality and security.",
+        "points": [
+          "Fire, smoke and gas cloud detection",
+          "PPE and unsafe-act monitoring",
+          "Defect and anomaly inspection"
+        ]
+      },
+      "agents": {
+        "title": "Multi-agent AI systems",
+        "desc": "Teams of AI agents that plan, coordinate and act across your tools and workflows, with humans in the loop.",
+        "points": [
+          "Autonomous workflow orchestration",
+          "Tool and system integrations",
+          "Human approval and audit trails"
+        ]
+      },
+      "llm": {
+        "title": "Sovereign LLM & API",
+        "desc": "Xarka’s own language models through a secure API or fully on premises, with no foreign model dependency.",
+        "points": [
+          "Low-latency inference endpoints",
+          "On-premise and air-gapped deployment",
+          "Fine-tuning on your data"
+        ]
+      },
+      "documents": {
+        "title": "Document intelligence",
+        "desc": "Read, extract and reason over contracts, forms, reports and records at enterprise scale.",
+        "points": [
+          "OCR for scanned and handwritten text",
+          "Clause and field extraction",
+          "Search and summarisation"
+        ]
+      },
+      "predictive": {
+        "title": "Predictive analytics",
+        "desc": "Forecast failures, demand and risk from operational data before they affect the business.",
+        "points": [
+          "Predictive maintenance",
+          "Anomaly and risk detection",
+          "Demand and capacity forecasting"
+        ]
+      },
+      "voice": {
+        "title": "Voice & conversational AI",
+        "desc": "Natural voice and chat assistants for customers and field teams, in Indian and global languages.",
+        "points": [
+          "Multilingual voice agents",
+          "Contact-centre automation",
+          "Hands-free field assistants"
+        ]
+      }
+    },
+    "moreTitle": "Need something else?",
+    "moreDesc": "We build custom AI systems for problems that don’t fit a template.",
+    "moreCta": "Book a call",
+    "chapter": "Vision AI, sovereign LLMs and more"
   },
   "product": {
-    "sectionLabel": "Product",
+    "sectionLabel": "Case study",
     "heading": "LawgicHub",
     "subtitle": "A legal intelligence platform built for research, drafting, and high-stakes workflows—where accuracy, auditability, and speed matter.",
     "stat1Label": "Cases processed",
@@ -74,7 +376,9 @@
       "eyebrow": "Practice surface",
       "heading": "Built for the way litigation actually runs",
       "subtitle": "Drafts, judgments, court alerts, and your calendar in one workspace, so context follows you from research to filing."
-    }
+    },
+    "chapter": "Multi-agent systems",
+    "agentsDesc": "Our multi-agent systems in production: a legal intelligence platform where AI agents research, draft and cross-check together, built for high-stakes work where accuracy, auditability and speed matter."
   },
   "solutions": {
     "sectionLabel": "Industries",
@@ -218,7 +522,7 @@
     "toastErrorDesc": "Please try again or email us directly at xarka.tech@xarka.in"
   },
   "footer": {
-    "description": "XARKA AI Technologies builds enterprise-grade AI for legal operations and regulated industries. Headquartered in Mumbai, India.",
+    "description": "XARKA AI Technologies builds digital twins, vision AI and multi-agent systems on a sovereign AI stack. Headquartered in Mumbai, India.",
     "platform": "Platform",
     "product": "Product",
     "company": "Company",
@@ -234,7 +538,9 @@
       "resources": "Resources",
       "demo": "Book a call",
       "login": "Log in",
-      "contact": "Contact"
+      "contact": "Contact",
+      "digitalTwins": "Digital twins",
+      "capabilities": "Capabilities"
     }
   },
   "blog": {

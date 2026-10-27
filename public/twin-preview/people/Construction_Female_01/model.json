@@ -1,0 +1,82 @@
+{
+ "name": "Construction_Female_01",
+ "sex": "f",
+ "vertices": 5504,
+ "indices": 25986,
+ "indexType": "u16",
+ "groups": [
+  {
+   "start": 0,
+   "count": 13827,
+   "kind": "body"
+  },
+  {
+   "start": 13827,
+   "count": 9639,
+   "kind": "head"
+  },
+  {
+   "start": 23466,
+   "count": 2520,
+   "kind": "gear"
+  }
+ ],
+ "bones": 24,
+ "frames": 463,
+ "clips": {
+  "idle": {
+   "start": 0,
+   "count": 90,
+   "fps": 15.0,
+   "kind": "pingpong"
+  },
+  "look": {
+   "start": 90,
+   "count": 67,
+   "fps": 15.0,
+   "kind": "loop"
+  },
+  "work": {
+   "start": 157,
+   "count": 90,
+   "fps": 15.0,
+   "kind": "pingpong"
+  },
+  "radio": {
+   "start": 247,
+   "count": 90,
+   "fps": 15.0,
+   "kind": "pingpong"
+  },
+  "inspect": {
+   "start": 337,
+   "count": 90,
+   "fps": 15.0,
+   "kind": "pingpong"
+  },
+  "walk": {
+   "start": 427,
+   "count": 36,
+   "fps": 30.0,
+   "kind": "cycle",
+   "stride": 1.4652
+  }
+ },
+ "offsets": {
+  "position": 0,
+  "normal": 66048,
+  "uv": 82560,
+  "skinIndex": 126592,
+  "skinWeight": 148608,
+  "part": 170624,
+  "index": 176128,
+  "anim": 228100
+ },
+ "height": 1.743,
+ "textures": {
+  "body": "body.jpg",
+  "head": "head.jpg",
+  "gear": "gear.jpg"
+ },
+ "cardsHair": false
+}

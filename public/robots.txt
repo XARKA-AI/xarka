@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://xarkaai.com/sitemap.xml
+Sitemap: https://www.xarka.in/sitemap.xml

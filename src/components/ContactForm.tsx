@@ -76,6 +76,8 @@ const ContactForm = ({ idPrefix = "form", messagePlaceholderKey = "contact.messa
           </label>
           <Input
             id={`${idPrefix}-name`}
+            autoComplete="name"
+            aria-required="true"
             value={form.name}
             onChange={(e) => setForm({ ...form, name: e.target.value })}
             placeholder={t("contact.namePlaceholder")}
@@ -90,6 +92,8 @@ const ContactForm = ({ idPrefix = "form", messagePlaceholderKey = "contact.messa
           <Input
             id={`${idPrefix}-email`}
             type="email"
+            autoComplete="email"
+            aria-required="true"
             value={form.email}
             onChange={(e) => setForm({ ...form, email: e.target.value })}
             placeholder={t("contact.emailPlaceholder")}
@@ -104,6 +108,7 @@ const ContactForm = ({ idPrefix = "form", messagePlaceholderKey = "contact.messa
         </label>
         <Input
           id={`${idPrefix}-company`}
+          autoComplete="organization"
           value={form.company}
           onChange={(e) => setForm({ ...form, company: e.target.value })}
           placeholder={t("contact.companyPlaceholder")}
@@ -116,6 +121,8 @@ const ContactForm = ({ idPrefix = "form", messagePlaceholderKey = "contact.messa
           {t("contact.phoneLabel")}
         </label>
         <PhoneInput
+          id={`${idPrefix}-phone`}
+          autoComplete="tel"
           international
           defaultCountry="IN"
           value={phone}
@@ -130,6 +137,7 @@ const ContactForm = ({ idPrefix = "form", messagePlaceholderKey = "contact.messa
         </label>
         <Textarea
           id={`${idPrefix}-message`}
+          aria-required="true"
           value={form.message}
           onChange={(e) => setForm({ ...form, message: e.target.value })}
           placeholder={t(messagePlaceholderKey)}

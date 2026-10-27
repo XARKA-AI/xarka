@@ -36,16 +36,6 @@ const ContactSection = () => {
     return () => observer.disconnect();
   }, []);
 
-  // This section is lazy-loaded, so the browser's native hash jump can fire before it exists.
-  useEffect(() => {
-    if (window.location.hash !== `#${BOOKING_SECTION_ID}`) return;
-    const timer = window.setTimeout(
-      () => document.getElementById(BOOKING_SECTION_ID)?.scrollIntoView({ behavior: "instant" }),
-      50,
-    );
-    return () => window.clearTimeout(timer);
-  }, []);
-
   return (
     <section id={BOOKING_SECTION_ID} className="section-padding relative overflow-hidden border-t border-border">
       <SectionPhotoBackdrop src="/assets/xarka8.jpg" />

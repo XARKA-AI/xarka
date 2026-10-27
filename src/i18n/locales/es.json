@@ -8,7 +8,9 @@
     "resources": "Recursos",
     "contact": "Contacto",
     "login": "Iniciar sesión",
-    "bookDemo": "Reservar llamada"
+    "bookDemo": "Reservar llamada",
+    "digitalTwins": "Gemelos digitales",
+    "capabilities": "Capacidades"
   },
   "hero": {
     "title": "Inteligencia empresarial para operaciones legales.",
@@ -24,46 +26,346 @@
   },
   "trust": {
     "ariaLabel": "Por qué los equipos eligen Xarka",
-    "heading": "Diseñado para soberanía, seguridad y defensa",
-    "subtitle": "Xarka ofrece infraestructura de IA empresarial y plataformas legales listas para producción para organizaciones que no pueden comprometer el control de datos, el cumplimiento ni la propiedad a largo plazo.",
+    "heading": "Gemelos digitales, visión artificial y sistemas multiagente, en infraestructura que usted controla",
+    "subtitle": "Xarka crea IA que ve, simula y actúa sobre su propia pila de modelos, desplegada en su entorno para que sus datos, modelos y propiedad intelectual sigan bajo su control.",
     "label": "Confiado por los equipos que construyen con Xarka",
     "logosAlt": "Logotipos de socios y clientes."
   },
-  "about": {
-    "sectionLabel": "Plataforma",
-    "heading": "Tres formas de implementar la IA empresarial",
-    "subtitle": "Desde acceso API hasta infraestructura local propia: elija el modelo de participación que se ajuste a su escala, requisitos de cumplimiento y madurez operativa.",
-    "keyHighlights": "Capacidades",
-    "inference": {
-      "title": "Inferencia",
-      "def": "Acceso a la API del LLM",
-      "desc": "Conéctese a la pila de modelos patentada de Xarka a través de una API segura. Escale el uso sin administrar infraestructura, canales de capacitación u operaciones modelo.",
-      "f1": "Puntos finales de baja latencia para aplicaciones de producción.",
-      "f2": "Manejo de datos soberanos alineados con los requisitos jurisdiccionales.",
-      "f3": "Integración directa a través de interfaces REST y gRPC.",
-      "f4": "Precios basados ​​en el uso sin compromiso inicial."
+  "digitalTwin": {
+    "sectionLabel": "Donde lideramos",
+    "heading": "Gemelos digitales de los lugares que importan",
+    "subtitle": "Un modelo vivo de su instalación, alimentado por sus propias cámaras, sensores y sistemas de control. Pruebe un cambio, ensaye una emergencia o detecte una falla a tiempo en el gemelo, donde los errores no cuestan nada, y luego actúe sobre la instalación real sabiendo ya el resultado.",
+    "previewTitle": "Vista previa interactiva de un gemelo digital 3D",
+    "previewLabel": "Vista previa 3D en vivo",
+    "previewLoading": "Construyendo el gemelo…",
+    "previewCta": "Explorar en 3D",
+    "previewHint": "Arrastre para girar, desplace para hacer zoom",
+    "bar": {
+      "overview": {
+        "label": "Vista general",
+        "desc": "Planta de procesamiento de gas de demostración construida con el motor de gemelos de Xarka"
+      },
+      "sensors": {
+        "label": "Sensores en vivo",
+        "desc": "Lecturas de presión, nivel, vibración y gas transmitidas desde campo a cada activo."
+      },
+      "vision": {
+        "label": "Visión artificial",
+        "desc": "La analítica de CCTV verifica EPP y actos inseguros en tiempo real, sin hardware adicional."
+      },
+      "gas": {
+        "label": "Fuga de gas",
+        "desc": "Detecte una fuga, modele la nube con el viento real y despeje la zona de exclusión en segundos."
+      },
+      "fire": {
+        "label": "Respuesta a incendios",
+        "desc": "Fuego detectado en cámara, diluvio activado y la cuadrilla guiada al punto de reunión."
+      },
+      "maintenance": {
+        "label": "Mantenimiento predictivo",
+        "desc": "Salud de los equipos rotativos pronosticada días antes de una falla."
+      },
+      "permits": {
+        "label": "Permisos de trabajo",
+        "desc": "Cada permiso y aislamiento activo, mostrado donde se realiza el trabajo."
+      }
     },
-    "paas": {
-      "title": "PaaS",
-      "def": "Productividad como servicio",
-      "desc": "Flujos de trabajo agentes diseñados específicamente para resultados comerciales definidos. Diseñamos, implementamos, monitoreamos y optimizamos, para que sus equipos se centren en los resultados, no en las operaciones.",
-      "f1": "Flujos de trabajo asignados a sus procesos y modelo de gobernanza.",
-      "f2": "Implementación gestionada con SLA empresariales.",
-      "f3": "Monitoreo continuo y respuesta proactiva a incidentes.",
-      "f4": "Optimización continua a medida que evolucionan los requisitos."
+    "fx": {
+      "helmet": "casco",
+      "noHelmet": "sin casco",
+      "camera": "CCTV · Visión artificial",
+      "leak": "Fuga de H₂S detectada · 48 ppm",
+      "zone": "Zona de exclusión",
+      "fire": "Incendio en tanque · detectado en 2 s",
+      "deluge": "Diluvio activo",
+      "muster": "Punto de reunión · 38/38 a salvo",
+      "risk": "Expansor K-301 · desgaste de rodamiento · 78% de riesgo de falla en 9 días",
+      "healthy": "Secador D-302 · en buen estado",
+      "hot": "Permiso de trabajo en caliente · activo",
+      "confined": "Espacio confinado · prueba de gas OK",
+      "isolation": "Aislamiento eléctrico · LOTO",
+      "unitGsu": "Unidad de endulzamiento de gas",
+      "unitTanks": "Parque de tanques",
+      "unitPower": "Sala de control · subestación · antorcha",
+      "unitLpg": "Unidad de recuperación de GLP",
+      "unitSpheres": "Esferas de GLP",
+      "unitCooling": "Torres de refrigeración",
+      "road": "Vía principal",
+      "route": "Ruta de evacuación · a barlovento"
     },
-    "bot": {
-      "title": "BOT",
-      "def": "Construir · Operar · Transferir",
-      "desc": "Infraestructura de IA de pila completa implementada en su entorno. Construimos y operamos hasta la entrega; luego, su equipo posee los modelos, los datos y la propiedad intelectual por completo.",
-      "f1": "Implementación local dentro de su perímetro de seguridad.",
-      "f2": "Propiedad IP completa de modelos, conjuntos de datos y flujos de trabajo.",
-      "f3": "Transferencia estructurada de conocimiento para sus equipos de ingeniería.",
-      "f4": "No hay dependencia continua del proveedor después de la transferencia."
-    }
+    "cases": {
+      "title": "Gemelos en acción",
+      "crowd": {
+        "label": "Seguridad de multitudes",
+        "title": "Congestión en noche de concierto en un recinto",
+        "desc": "El recinto principal de conciertos de un gran parque de festivales en noche de show, con la multitud del gemelo en vivo. Nuestra analítica de multitudes muestra dónde es más densa, cuenta a todas las personas a la vista fotograma a fotograma y avisa en cuanto el foso frente al escenario supera su límite seguro.",
+        "cam": "Cám 07 · en vivo",
+        "total": "Personas en vista",
+        "pit": "Foso frente al escenario",
+        "high": "sobre el límite seguro",
+        "low": "Baja",
+        "dense": "Densa"
+      },
+      "welding": {
+        "label": "Manufactura",
+        "title": "Soldadura robótica corregida por visión",
+        "desc": "Una cámara encuentra la junta real en cada pieza y el robot corrige su trayectoria antes de soldar. Construido, entrenado y validado por completo en una celda simulada en NVIDIA Isaac Sim.",
+        "zoomLabel": "Seguimiento de costura · zoom",
+        "accuracy": "Antorcha sobre la junta",
+        "seam": "JUNTA",
+        "arc": "ARCO",
+        "tracking": "Siguiendo la junta"
+      },
+      "solar": {
+        "label": "Fabricación de células solares",
+        "title": "Una planta de células solares TOPCon, operada desde su gemelo",
+        "desc": "Las 407 herramientas de proceso, 11 líneas y 137 cámaras de la planta en un solo modelo en vivo. La salud de máquinas convierte una bomba que se desvía en un trabajo de TPM planificado antes de que pare una línea, y la visión artificial revisa la indumentaria y los EPI en cada cámara, registrando cada infracción con su zona, hora y grabación.",
+        "cam": "CAM-L1-045 · Bahía PECVD",
+        "healthView": "Salud de máquinas · corte",
+        "flag": "Sin mascarilla ni capucha · detectado y registrado",
+        "legend": {
+          "ok": "Sana",
+          "watch": "Vigilar",
+          "risk": "En riesgo",
+          "pm": "PM"
+        },
+        "dashboards": "Paneles de planta",
+        "kpi": {
+          "oee": "OEE de planta",
+          "compliance": "Cumplimiento EPI",
+          "events": "Eventos del turno",
+          "open": "Abiertos",
+          "pmComp": "Cumplimiento PM"
+        },
+        "oeeByLine": "OEE por línea",
+        "atRisk": "Fallos previstos",
+        "health": "Salud",
+        "rul": "RUL",
+        "days": "{{n}} días",
+        "byType": "Eventos por tipo",
+        "type": {
+          "gown": "Indumentaria",
+          "chem": "EPI químico",
+          "zone": "Zona restringida",
+          "tailgate": "Acceso a rebufo",
+          "run": "Correr"
+        },
+        "kind": {
+          "health": "Salud"
+        },
+        "simulated": "Datos de planta simulados",
+        "tab": {
+          "fleet": "TPM",
+          "tool": "Equipo",
+          "wo": "Orden de trabajo",
+          "hse": "HSE"
+        },
+        "hud": {
+          "crit": "L05-PEF-02 · salud de máquina",
+          "pm": "L05-PEF-02 · mantenimiento planificado",
+          "cam2": "CAM-L1-032 · banco húmedo"
+        },
+        "flagCrit": "Bomba seca fallando · fallo previsto en 2 días",
+        "flagPm": "Cambio de bomba en curso · cambio de lote línea 5",
+        "flag2": "Sin protector facial en el banco húmedo · detectado y registrado",
+        "tool": {
+          "vib": "Vibración",
+          "vibUnit": "mm/s",
+          "limit": "Límite",
+          "fdc": "FDC: vibración de la bomba sobre su límite",
+          "pred": "Desgaste de rodamiento: fallo previsto en 2 días",
+          "spare": "Bomba seca de repuesto reservada en almacén",
+          "window": "Cambiar antes del fallo",
+          "now": "ahora"
+        },
+        "wo": {
+          "title": "Cambio de bomba seca, L05-PEF-02",
+          "steps": {
+            "predicted": "Fallo previsto por el gemelo",
+            "spare": "Bomba de repuesto reservada",
+            "slot": "Programada en el cambio de la línea 5",
+            "approved": "Aprobada por mantenimiento",
+            "swap": "Cambio de bomba",
+            "back": "Equipo de vuelta en producción"
+          },
+          "forecast": "Mantenimiento, próximos 14 días",
+          "fPlanned": "Planificado",
+          "fPredicted": "Previsto",
+          "done": "Completada",
+          "eta": "Prevista {{t}}",
+          "downtime": "Parada",
+          "runToFail": "Hasta el fallo",
+          "today": "Hoy"
+        },
+        "fleet": {
+          "mix": "Salud de equipos · {{n}}",
+          "target": "Objetivo {{n}} %"
+        },
+        "hse": {
+          "clear": "Sin incidencias",
+          "clearNote": "Ninguna infracción abierta en las cámaras",
+          "closedN": "{{n}} cerradas",
+          "conf": "Confianza",
+          "notified": "Supervisor avisado",
+          "clip": "Clip guardado",
+          "rule": {
+            "gown": "Sin mascarilla ni capucha",
+            "shield": "Sin protector facial en banco húmedo"
+          },
+          "gownZone": "Zona PECVD · línea 1",
+          "shieldZone": "Banco húmedo · línea 1"
+        }
+      },
+      "vikshan": {
+        "label": "Defensa · visión 360°",
+        "title": "VIKSHAN-360: visión completa para vehículos blindados",
+        "desc": "Cámaras diurnas y térmicas alrededor del vehículo, fusionadas en una unidad de borde. Personas, vehículos, drones y obstáculos se detectan, se miden y se sitúan en una sola imagen de 360° para el comandante, sin ángulos muertos. Mostrado en simulación.",
+        "mode": {
+          "cov": "Cobertura · 360°",
+          "day": "Cámara diurna · detección",
+          "ir": "Térmica · detección"
+        },
+        "contacts": "Contactos"
+      },
+      "port": {
+        "label": "Puertos · seguimiento de contenedores",
+        "title": "Un gemelo portuario que sigue cada contenedor que sale del buque",
+        "desc": "Las cámaras de las grúas de muelle siguen cada contenedor desde el buque hasta el camión. La visión lee su número, revisa el precinto y los daños de la caja, y cada movimiento entra en el plan de patio del gemelo en el momento.",
+        "cam": "Grúa STS 04 · cámara de muelle",
+        "tally": "Registro de grúa",
+        "size": "Tamaño · tipo",
+        "seal": "Precinto",
+        "sealOk": "Intacto",
+        "damage": "Daños",
+        "damageNone": "Ninguno detectado",
+        "move": "Movimiento",
+        "moveV": "Descarga · bahía 14",
+        "lifting": "En elevación",
+        "logged": "Registrado en el plan de patio"
+      }
+    },
+    "features": [
+      {
+        "title": "Sincronización de datos en vivo",
+        "desc": "Las señales de IoT, DCS y SCADA mantienen el gemelo al ritmo de la planta real."
+      },
+      {
+        "title": "Visión artificial integrada",
+        "desc": "Cada cámara se convierte en un sensor de incendios, gas, EPP y multitudes."
+      },
+      {
+        "title": "Simule antes de actuar",
+        "desc": "Ejecute incidentes, simulacros y escenarios hipotéticos de forma segura en el gemelo."
+      },
+      {
+        "title": "Se ejecuta en sus instalaciones",
+        "desc": "Desplegado en nuestra plataforma soberana, dentro de su perímetro de seguridad."
+      }
+    ],
+    "typesTitle": "Dónde desplegamos gemelos",
+    "types": {
+      "industrial": {
+        "title": "Plantas industriales e inspección de seguridad",
+        "points": [
+          "Inspecciones de seguridad y permisos de trabajo",
+          "Simulación de fugas de gas e incendios",
+          "Detección de EPP y actos inseguros en CCTV"
+        ]
+      },
+      "manufacturing": {
+        "title": "Manufactura",
+        "points": [
+          "Monitoreo de líneas y máquinas",
+          "Mantenimiento predictivo",
+          "Análisis de rendimiento y calidad"
+        ]
+      },
+      "crowd": {
+        "title": "Seguridad de multitudes",
+        "points": [
+          "Densidad y flujo de público en vivo",
+          "Planificación de evacuación y rutas",
+          "Detección y respuesta a incidentes"
+        ]
+      },
+      "more": {
+        "title": "Infraestructura y más",
+        "points": [
+          "Monitoreo de activos y energía",
+          "Seguridad de accesos y perímetro",
+          "Gemelos a medida bajo solicitud"
+        ]
+      }
+    },
+    "chapter": "Gemelos digitales"
+  },
+  "capabilities": {
+    "sectionLabel": "Capacidades",
+    "heading": "Una plataforma de IA soberana, muchas formas de aprovecharla",
+    "subtitle": "Cada capacidad funciona con los modelos propios de Xarka y puede desplegarse en su entorno.",
+    "items": {
+      "vision": {
+        "title": "Visión artificial",
+        "desc": "Visión por computadora que convierte las cámaras existentes en detectores en tiempo real para seguridad, calidad y protección.",
+        "points": [
+          "Detección de fuego, humo y nubes de gas",
+          "Monitoreo de EPP y actos inseguros",
+          "Inspección de defectos y anomalías"
+        ]
+      },
+      "agents": {
+        "title": "Sistemas de IA multiagente",
+        "desc": "Equipos de agentes de IA que planifican, coordinan y actúan en sus herramientas y flujos de trabajo, con supervisión humana.",
+        "points": [
+          "Orquestación autónoma de flujos de trabajo",
+          "Integraciones con herramientas y sistemas",
+          "Aprobación humana y trazabilidad de auditoría"
+        ]
+      },
+      "llm": {
+        "title": "LLM y API soberanos",
+        "desc": "Los modelos de lenguaje propios de Xarka mediante una API segura o totalmente en sus instalaciones, sin dependencia de modelos extranjeros.",
+        "points": [
+          "Endpoints de inferencia de baja latencia",
+          "Despliegue local y aislado (air-gapped)",
+          "Ajuste fino con sus datos"
+        ]
+      },
+      "documents": {
+        "title": "Inteligencia documental",
+        "desc": "Lea, extraiga y razone sobre contratos, formularios, informes y registros a escala empresarial.",
+        "points": [
+          "OCR para texto escaneado y manuscrito",
+          "Extracción de cláusulas y campos",
+          "Búsqueda y resúmenes"
+        ]
+      },
+      "predictive": {
+        "title": "Analítica predictiva",
+        "desc": "Anticipe fallos, demanda y riesgos a partir de datos operativos antes de que afecten al negocio.",
+        "points": [
+          "Mantenimiento predictivo",
+          "Detección de anomalías y riesgos",
+          "Previsión de demanda y capacidad"
+        ]
+      },
+      "voice": {
+        "title": "IA de voz y conversacional",
+        "desc": "Asistentes de voz y chat naturales para clientes y equipos de campo, en idiomas indios y globales.",
+        "points": [
+          "Agentes de voz multilingües",
+          "Automatización del centro de contacto",
+          "Asistentes de campo manos libres"
+        ]
+      }
+    },
+    "moreTitle": "¿Necesita algo más?",
+    "moreDesc": "Construimos sistemas de IA a medida para problemas que no encajan en una plantilla.",
+    "moreCta": "Reservar llamada",
+    "chapter": "Visión artificial, LLM soberanos y más"
   },
   "product": {
-    "sectionLabel": "Producto",
+    "sectionLabel": "Caso de estudio",
     "heading": "LawgicHub",
     "subtitle": "Una plataforma de inteligencia jurídica creada para investigación, redacción y flujos de trabajo de alto riesgo, donde la precisión, la auditabilidad y la velocidad son importantes.",
     "stat1Label": "Casos procesados",
@@ -71,13 +373,16 @@
     "stat3Label": "Tiempo ahorrado en investigación",
     "stat4Label": "Eficiencia de costos",
     "visitBtn": "Visita LawgicHub",
+    "visitLinkLabel": "Abrir",
     "imageAltDesktop": "Plataforma LawgicHub en escritorio",
     "imageAltMobile": "Plataforma LawgicHub en dispositivos móviles",
     "practiceSurface": {
       "eyebrow": "Superficie de trabajo",
       "heading": "Diseñado para cómo funciona realmente el litigio",
       "subtitle": "Borradores, sentencias, alertas judiciales y calendario en un solo espacio de trabajo, para que el contexto le acompañe desde la investigación hasta la presentación."
-    }
+    },
+    "chapter": "Sistemas multiagente",
+    "agentsDesc": "Nuestros sistemas multiagente en producción: una plataforma de inteligencia jurídica donde agentes de IA investigan, redactan y verifican juntos, creada para trabajo crítico donde importan la precisión, la trazabilidad y la velocidad."
   },
   "solutions": {
     "sectionLabel": "Industrias",
@@ -221,7 +526,7 @@
     "toastErrorDesc": "Vuelva a intentarlo o escríbanos directamente a xarka.tech@xarka.in"
   },
   "footer": {
-    "description": "XARKA AI Technologies desarrolla IA empresarial para operaciones legales e industrias reguladas. Con sede en Mumbai, India.",
+    "description": "XARKA AI Technologies crea gemelos digitales, visión artificial y sistemas multiagente sobre una plataforma de IA soberana. Con sede en Bombay, India.",
     "platform": "Plataforma",
     "product": "Producto",
     "company": "Empresa",
@@ -237,7 +542,9 @@
       "resources": "Recursos",
       "demo": "Reservar llamada",
       "login": "Iniciar sesión",
-      "contact": "Contacto"
+      "contact": "Contacto",
+      "digitalTwins": "Gemelos digitales",
+      "capabilities": "Capacidades"
     }
   },
   "blog": {

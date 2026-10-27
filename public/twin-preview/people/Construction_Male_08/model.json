@@ -1,0 +1,82 @@
+{
+ "name": "Construction_Male_08",
+ "sex": "m",
+ "vertices": 5386,
+ "indices": 25422,
+ "indexType": "u16",
+ "groups": [
+  {
+   "start": 0,
+   "count": 13812,
+   "kind": "body"
+  },
+  {
+   "start": 13812,
+   "count": 9090,
+   "kind": "head"
+  },
+  {
+   "start": 22902,
+   "count": 2520,
+   "kind": "gear"
+  }
+ ],
+ "bones": 24,
+ "frames": 466,
+ "clips": {
+  "idle": {
+   "start": 0,
+   "count": 90,
+   "fps": 15.0,
+   "kind": "pingpong"
+  },
+  "look": {
+   "start": 90,
+   "count": 70,
+   "fps": 15.0,
+   "kind": "loop"
+  },
+  "work": {
+   "start": 160,
+   "count": 90,
+   "fps": 15.0,
+   "kind": "pingpong"
+  },
+  "radio": {
+   "start": 250,
+   "count": 90,
+   "fps": 15.0,
+   "kind": "pingpong"
+  },
+  "inspect": {
+   "start": 340,
+   "count": 90,
+   "fps": 15.0,
+   "kind": "pingpong"
+  },
+  "walk": {
+   "start": 430,
+   "count": 36,
+   "fps": 30.0,
+   "kind": "cycle",
+   "stride": 1.224
+  }
+ },
+ "offsets": {
+  "position": 0,
+  "normal": 64632,
+  "uv": 80792,
+  "skinIndex": 123880,
+  "skinWeight": 145424,
+  "part": 166968,
+  "index": 172356,
+  "anim": 223200
+ },
+ "height": 1.802,
+ "textures": {
+  "body": "body.jpg",
+  "head": "head.jpg",
+  "gear": "gear.jpg"
+ },
+ "cardsHair": false
+}

@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { Link, useLocation } from "react-router-dom";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 import { Globe, Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
@@ -17,14 +17,15 @@ const Navbar = () => {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const location = useLocation();
+  const navigate = useNavigate();
   const { t, i18n } = useTranslation();
 
   const isHome = location.pathname === "/";
   const overlay = isHome && !scrolled && !mobileOpen;
 
   const leftNavItems = [
-    { labelKey: "nav.platform", href: "/#platform" },
-    { labelKey: "nav.products", href: "/#product" },
+    { labelKey: "nav.digitalTwins", href: "/#platform" },
+    { labelKey: "nav.capabilities", href: "/#capabilities" },
     { labelKey: "nav.industries", href: "/#solutions" },
     { labelKey: "nav.resources", href: "/blog" },
   ];
@@ -60,7 +61,7 @@ const Navbar = () => {
       if (location.pathname === "/") {
         document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
       } else {
-        window.location.href = href;
+        navigate(href);
       }
     }
   };

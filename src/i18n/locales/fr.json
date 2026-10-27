@@ -8,7 +8,9 @@
     "resources": "Ressources",
     "contact": "Contact",
     "login": "Connexion",
-    "bookDemo": "Réserver un appel"
+    "bookDemo": "Réserver un appel",
+    "digitalTwins": "Jumeaux numériques",
+    "capabilities": "Capacités"
   },
   "hero": {
     "title": "Intelligence d'entreprise pour les opérations juridiques.",
@@ -24,46 +26,346 @@
   },
   "trust": {
     "ariaLabel": "Pourquoi les équipes choisissent Xarka",
-    "heading": "Conçu pour la souveraineté, la sécurité et la défendabilité",
-    "subtitle": "Xarka fournit une infrastructure d’IA d’entreprise et des plateformes juridiques prêtes pour la production aux organisations qui ne peuvent pas compromettre le contrôle des données, la conformité ou la propriété à long terme.",
+    "heading": "Jumeaux numériques, vision IA et systèmes multi‑agents, sur une infrastructure que vous maîtrisez",
+    "subtitle": "Xarka conçoit une IA qui voit, simule et agit, sur sa propre pile de modèles et déployée dans votre environnement, pour que vos données, modèles et propriété intellectuelle restent sous votre contrôle.",
     "label": "Approuvé par les équipes qui construisent avec Xarka",
     "logosAlt": "Logos partenaires et clients"
   },
-  "about": {
-    "sectionLabel": "Plate-forme",
-    "heading": "Trois façons de déployer l'IA d'entreprise",
-    "subtitle": "De l'accès API à l'infrastructure sur site entièrement détenue, choisissez le modèle d'engagement qui correspond à votre échelle, à vos exigences de conformité et à votre maturité opérationnelle.",
-    "keyHighlights": "Capacités",
-    "inference": {
-      "title": "Inférence",
-      "def": "Accès à l'API LLM",
-      "desc": "Connectez-vous à la pile de modèles propriétaire de Xarka via une API sécurisée. Faites évoluer l’utilisation sans gérer l’infrastructure, les pipelines de formation ou les opérations de modèle.",
-      "f1": "Points de terminaison à faible latence pour les applications de production.",
-      "f2": "Gestion souveraine des données alignée sur les exigences juridictionnelles.",
-      "f3": "Intégration directe via les interfaces REST et gRPC.",
-      "f4": "Tarification basée sur l'utilisation sans engagement initial."
+  "digitalTwin": {
+    "sectionLabel": "Là où nous excellons",
+    "heading": "Des jumeaux numériques des lieux qui comptent",
+    "subtitle": "Un modèle vivant de votre site, alimenté par ses propres caméras, capteurs et systèmes de contrôle. Testez un changement, répétez une urgence ou détectez une panne tôt dans le jumeau, où les erreurs ne coûtent rien, puis agissez sur le site réel en connaissant déjà le résultat.",
+    "previewTitle": "Aperçu interactif d’un jumeau numérique 3D",
+    "previewLabel": "Aperçu 3D en direct",
+    "previewLoading": "Construction du jumeau…",
+    "previewCta": "Explorer en 3D",
+    "previewHint": "Faites glisser pour tourner, défilez pour zoomer",
+    "bar": {
+      "overview": {
+        "label": "Vue d’ensemble",
+        "desc": "Site de traitement de gaz de démonstration construit avec le moteur de jumeaux de Xarka"
+      },
+      "sensors": {
+        "label": "Capteurs en direct",
+        "desc": "Pression, niveau, vibrations et gaz remontés du terrain sur chaque équipement."
+      },
+      "vision": {
+        "label": "Vision IA",
+        "desc": "L’analyse vidéo vérifie les EPI et les actes dangereux en temps réel, sans matériel supplémentaire."
+      },
+      "gas": {
+        "label": "Fuite de gaz",
+        "desc": "Détecter une fuite, modéliser le panache avec le vent réel et évacuer la zone d’exclusion en quelques secondes."
+      },
+      "fire": {
+        "label": "Réponse incendie",
+        "desc": "Feu détecté à la caméra, déluge déclenché et équipe guidée vers le point de rassemblement."
+      },
+      "maintenance": {
+        "label": "Maintenance prédictive",
+        "desc": "État des machines tournantes prévu plusieurs jours avant une panne."
+      },
+      "permits": {
+        "label": "Permis de travail",
+        "desc": "Chaque permis et consignation actifs affichés là où le travail a lieu."
+      }
     },
-    "paas": {
-      "title": "PaaS",
-      "def": "La productivité en tant que service",
-      "desc": "Des flux de travail agents spécialement conçus pour des résultats commerciaux définis. Nous concevons, déployons, surveillons et optimisons afin que vos équipes se concentrent sur les résultats et non sur les opérations.",
-      "f1": "Des workflows adaptés à vos processus et à votre modèle de gouvernance.",
-      "f2": "Déploiement géré avec les SLA d'entreprise.",
-      "f3": "Surveillance continue et réponse proactive aux incidents.",
-      "f4": "Optimisation continue à mesure que les besoins évoluent."
+    "fx": {
+      "helmet": "casque",
+      "noHelmet": "sans casque",
+      "camera": "CCTV · Vision IA",
+      "leak": "Fuite de H₂S détectée · 48 ppm",
+      "zone": "Zone d’exclusion",
+      "fire": "Feu de bac · détecté en 2 s",
+      "deluge": "Déluge actif",
+      "muster": "Point de rassemblement · 38/38 en sécurité",
+      "risk": "Détendeur K-301 · usure de roulement · 78 % de risque de panne sous 9 jours",
+      "healthy": "Sécheur D-302 · en bon état",
+      "hot": "Permis de travail à chaud · actif",
+      "confined": "Espace confiné · test gaz OK",
+      "isolation": "Consignation électrique · LOTO",
+      "unitGsu": "Unité d’adoucissement du gaz",
+      "unitTanks": "Parc de stockage",
+      "unitPower": "Salle de contrôle · poste électrique · torchère",
+      "unitLpg": "Unité de récupération de GPL",
+      "unitSpheres": "Sphères de GPL",
+      "unitCooling": "Tours de refroidissement",
+      "road": "Route principale",
+      "route": "Itinéraire d’évacuation · au vent"
     },
-    "bot": {
-      "title": "BOT",
-      "def": "Construire · Exploiter · Transférer",
-      "desc": "Infrastructure d'IA full-stack déployée au sein de votre environnement. Nous construisons et exploitons jusqu'à la remise, puis votre équipe est entièrement propriétaire des modèles, des données et de la propriété intellectuelle.",
-      "f1": "Déploiement sur site au sein de votre périmètre de sécurité.",
-      "f2": "Propriété IP complète des modèles, des ensembles de données et des flux de travail.",
-      "f3": "Transfert de connaissances structuré pour vos équipes d’ingénierie.",
-      "f4": "Aucune dépendance continue avec le fournisseur après le transfert."
-    }
+    "cases": {
+      "title": "Jumeaux en action",
+      "crowd": {
+        "label": "Sécurité des foules",
+        "title": "Congestion un soir de concert dans une arène",
+        "desc": "L’arène de concert principale d’un grand parc de festival, un soir de spectacle, avec la foule du jumeau en direct. Notre analyse de foule montre où elle est la plus dense, compte chaque personne à l’image, image par image, et signale la fosse devant la scène dès qu’elle dépasse sa limite sûre.",
+        "cam": "Cam 07 · direct",
+        "total": "Personnes à l’image",
+        "pit": "Fosse devant la scène",
+        "high": "au-delà de la limite sûre",
+        "low": "Faible",
+        "dense": "Dense"
+      },
+      "welding": {
+        "label": "Industrie",
+        "title": "Soudage robotisé corrigé par la vision",
+        "desc": "Une caméra repère le vrai joint sur chaque pièce et le robot corrige sa trajectoire avant de souder. Conçu, entraîné et validé entièrement dans une cellule simulée sous NVIDIA Isaac Sim.",
+        "zoomLabel": "Suivi de joint · zoom",
+        "accuracy": "Torche sur le joint",
+        "seam": "JOINT",
+        "arc": "ARC",
+        "tracking": "Suivi du joint"
+      },
+      "solar": {
+        "label": "Fabrication de cellules solaires",
+        "title": "Une usine de cellules solaires TOPCon, pilotée depuis son jumeau",
+        "desc": "Les 407 équipements de procédé, 11 lignes et 137 caméras de l’usine dans un seul modèle en direct. La santé machine transforme une pompe qui dérive en intervention TPM planifiée avant qu’elle n’arrête une ligne, et la vision IA contrôle la tenue et les EPI sur chaque caméra, en consignant chaque infraction avec sa zone, son heure et ses images.",
+        "cam": "CAM-L1-045 · Baie PECVD",
+        "healthView": "Santé machine · vue en coupe",
+        "flag": "Sans masque ni cagoule · détecté et consigné",
+        "legend": {
+          "ok": "Saine",
+          "watch": "À surveiller",
+          "risk": "À risque",
+          "pm": "Maintenance"
+        },
+        "dashboards": "Tableaux de bord de l’usine",
+        "kpi": {
+          "oee": "TRS usine",
+          "compliance": "Conformité EPI",
+          "events": "Événements du poste",
+          "open": "Ouverts",
+          "pmComp": "Respect des PM"
+        },
+        "oeeByLine": "TRS par ligne",
+        "atRisk": "Pannes prévues",
+        "health": "Santé",
+        "rul": "RUL",
+        "days": "{{n}} jours",
+        "byType": "Événements par type",
+        "type": {
+          "gown": "Tenue",
+          "chem": "EPI chimique",
+          "zone": "Zone interdite",
+          "tailgate": "Talonnage",
+          "run": "Course"
+        },
+        "kind": {
+          "health": "Santé"
+        },
+        "simulated": "Données d’usine simulées",
+        "tab": {
+          "fleet": "TPM",
+          "tool": "Équipement",
+          "wo": "Ordre de travail",
+          "hse": "HSE"
+        },
+        "hud": {
+          "crit": "L05-PEF-02 · santé machine",
+          "pm": "L05-PEF-02 · maintenance planifiée",
+          "cam2": "CAM-L1-032 · paillasse humide"
+        },
+        "flagCrit": "Pompe sèche défaillante · panne prévue dans 2 jours",
+        "flagPm": "Remplacement de pompe en cours · changement de série ligne 5",
+        "flag2": "Pas d’écran facial à la paillasse humide · signalé et enregistré",
+        "tool": {
+          "vib": "Vibration",
+          "vibUnit": "mm/s",
+          "limit": "Seuil",
+          "fdc": "FDC : vibration de la pompe au-dessus du seuil",
+          "pred": "Usure du roulement : panne prévue dans 2 jours",
+          "spare": "Pompe sèche de rechange réservée au magasin",
+          "window": "Remplacer avant la panne",
+          "now": "maintenant"
+        },
+        "wo": {
+          "title": "Remplacement de pompe sèche, L05-PEF-02",
+          "steps": {
+            "predicted": "Panne prévue par le jumeau",
+            "spare": "Pompe de rechange réservée",
+            "slot": "Placé dans le changement de série ligne 5",
+            "approved": "Approuvé par la maintenance",
+            "swap": "Remplacement de la pompe",
+            "back": "Équipement remis en production"
+          },
+          "forecast": "Maintenance, 14 prochains jours",
+          "fPlanned": "Planifié",
+          "fPredicted": "Prévu",
+          "done": "Terminé",
+          "eta": "Prévu {{t}}",
+          "downtime": "Arrêt",
+          "runToFail": "Jusqu’à la panne",
+          "today": "Aujourd’hui"
+        },
+        "fleet": {
+          "mix": "Santé des équipements · {{n}}",
+          "target": "Objectif {{n}} %"
+        },
+        "hse": {
+          "clear": "Rien à signaler",
+          "clearNote": "Aucune infraction ouverte sur les caméras",
+          "closedN": "{{n}} clôturées",
+          "conf": "Confiance",
+          "notified": "Superviseur prévenu",
+          "clip": "Clip enregistré",
+          "rule": {
+            "gown": "Sans masque ni cagoule",
+            "shield": "Sans écran facial à la paillasse humide"
+          },
+          "gownZone": "Zone PECVD · ligne 1",
+          "shieldZone": "Paillasse humide · ligne 1"
+        }
+      },
+      "vikshan": {
+        "label": "Défense · vision 360°",
+        "title": "VIKSHAN-360 : vision panoramique pour véhicules blindés",
+        "desc": "Caméras jour et thermiques autour du véhicule, fusionnées sur une unité embarquée. Personnes, véhicules, drones et obstacles sont détectés, télémétrés et placés sur une seule image à 360° pour le chef de bord, sans angle mort. Présenté en simulation.",
+        "mode": {
+          "cov": "Couverture · 360°",
+          "day": "Caméra jour · détection",
+          "ir": "Thermique · détection"
+        },
+        "contacts": "Contacts"
+      },
+      "port": {
+        "label": "Ports · suivi des conteneurs",
+        "title": "Un jumeau portuaire qui suit chaque conteneur débarqué",
+        "desc": "Les caméras des portiques de quai suivent chaque conteneur du navire jusqu’au camion. La vision lit son numéro, contrôle le scellé et les dommages, et chaque mouvement entre aussitôt dans le plan de parc du jumeau.",
+        "cam": "Portique STS 04 · caméra de quai",
+        "tally": "Pointage du portique",
+        "size": "Taille · type",
+        "seal": "Scellé",
+        "sealOk": "Intact",
+        "damage": "Dommages",
+        "damageNone": "Aucun détecté",
+        "move": "Mouvement",
+        "moveV": "Déchargement · baie 14",
+        "lifting": "En levage",
+        "logged": "Enregistré au plan de parc"
+      }
+    },
+    "features": [
+      {
+        "title": "Synchronisation des données en direct",
+        "desc": "Les flux IoT, DCS et SCADA maintiennent le jumeau au rythme du site réel."
+      },
+      {
+        "title": "Vision IA intégrée",
+        "desc": "Chaque caméra devient un capteur pour l’incendie, le gaz, les EPI et les foules."
+      },
+      {
+        "title": "Simuler avant d’agir",
+        "desc": "Jouez incidents, exercices et scénarios hypothétiques en toute sécurité dans le jumeau."
+      },
+      {
+        "title": "Fonctionne sur vos sites",
+        "desc": "Déployé sur notre plateforme souveraine, à l’intérieur de votre périmètre de sécurité."
+      }
+    ],
+    "typesTitle": "Où nous déployons des jumeaux",
+    "types": {
+      "industrial": {
+        "title": "Sites industriels et inspection de sécurité",
+        "points": [
+          "Inspections de sécurité et permis de travail",
+          "Simulation de fuites de gaz et d’incendies",
+          "Détection des EPI et des actes dangereux sur CCTV"
+        ]
+      },
+      "manufacturing": {
+        "title": "Industrie manufacturière",
+        "points": [
+          "Supervision des lignes et des machines",
+          "Maintenance prédictive",
+          "Analyse du débit et de la qualité"
+        ]
+      },
+      "crowd": {
+        "title": "Sécurité des foules",
+        "points": [
+          "Densité et flux de foule en direct",
+          "Planification des évacuations et des itinéraires",
+          "Détection et réponse aux incidents"
+        ]
+      },
+      "more": {
+        "title": "Infrastructures et plus",
+        "points": [
+          "Supervision des actifs et de l’énergie",
+          "Sécurité des accès et du périmètre",
+          "Jumeaux sur mesure à la demande"
+        ]
+      }
+    },
+    "chapter": "Jumeaux numériques"
+  },
+  "capabilities": {
+    "sectionLabel": "Capacités",
+    "heading": "Une plateforme d’IA souveraine, de multiples usages",
+    "subtitle": "Chaque capacité repose sur les modèles propres de Xarka et peut être déployée dans votre environnement.",
+    "items": {
+      "vision": {
+        "title": "Vision IA",
+        "desc": "Une vision par ordinateur qui transforme les caméras existantes en détecteurs en temps réel pour la sécurité, la qualité et la sûreté.",
+        "points": [
+          "Détection du feu, de la fumée et des nuages de gaz",
+          "Surveillance des EPI et des actes dangereux",
+          "Inspection des défauts et anomalies"
+        ]
+      },
+      "agents": {
+        "title": "Systèmes d’IA multi-agents",
+        "desc": "Des équipes d’agents IA qui planifient, se coordonnent et agissent dans vos outils et processus, sous supervision humaine.",
+        "points": [
+          "Orchestration autonome des processus",
+          "Intégrations aux outils et systèmes",
+          "Validation humaine et pistes d’audit"
+        ]
+      },
+      "llm": {
+        "title": "LLM et API souverains",
+        "desc": "Les modèles de langage propres de Xarka via une API sécurisée ou entièrement sur site, sans dépendance à des modèles étrangers.",
+        "points": [
+          "Points d’inférence à faible latence",
+          "Déploiement sur site et isolé (air-gapped)",
+          "Ajustement fin sur vos données"
+        ]
+      },
+      "documents": {
+        "title": "Intelligence documentaire",
+        "desc": "Lisez, extrayez et analysez contrats, formulaires, rapports et dossiers à l’échelle de l’entreprise.",
+        "points": [
+          "OCR pour textes numérisés et manuscrits",
+          "Extraction de clauses et de champs",
+          "Recherche et synthèse"
+        ]
+      },
+      "predictive": {
+        "title": "Analytique prédictive",
+        "desc": "Anticipez pannes, demande et risques à partir des données opérationnelles avant qu’ils n’affectent l’activité.",
+        "points": [
+          "Maintenance prédictive",
+          "Détection des anomalies et des risques",
+          "Prévision de la demande et des capacités"
+        ]
+      },
+      "voice": {
+        "title": "IA vocale et conversationnelle",
+        "desc": "Des assistants vocaux et conversationnels naturels pour les clients et les équipes terrain, en langues indiennes et internationales.",
+        "points": [
+          "Agents vocaux multilingues",
+          "Automatisation des centres de contact",
+          "Assistants terrain mains libres"
+        ]
+      }
+    },
+    "moreTitle": "Besoin d’autre chose ?",
+    "moreDesc": "Nous concevons des systèmes d’IA sur mesure pour les problèmes qui ne rentrent dans aucun modèle.",
+    "moreCta": "Réserver un appel",
+    "chapter": "Vision IA, LLM souverains et plus"
   },
   "product": {
-    "sectionLabel": "Produit",
+    "sectionLabel": "Étude de cas",
     "heading": "LawgicHub",
     "subtitle": "Une plateforme de veille juridique conçue pour la recherche, la rédaction et les flux de travail à enjeux élevés, où la précision, l'auditabilité et la rapidité comptent.",
     "stat1Label": "Dossiers traités",
@@ -71,13 +373,16 @@
     "stat3Label": "Temps gagné sur la recherche",
     "stat4Label": "Rentabilité",
     "visitBtn": "Visitez LawgicHub",
+    "visitLinkLabel": "Ouvrir",
     "imageAltDesktop": "Plateforme LawgicHub sur ordinateur",
     "imageAltMobile": "Plateforme LawgicHub sur mobile",
     "practiceSurface": {
       "eyebrow": "Espace de travail",
       "heading": "Conçu pour la réalité du contentieux",
       "subtitle": "Brouillons, jugements, alertes judiciaires et calendrier dans un seul espace, afin que le contexte vous suive de la recherche au dépôt."
-    }
+    },
+    "chapter": "Systèmes multi-agents",
+    "agentsDesc": "Nos systèmes multi-agents en production : une plateforme d’intelligence juridique où des agents IA recherchent, rédigent et vérifient ensemble, conçue pour un travail à fort enjeu où comptent la précision, la traçabilité et la rapidité."
   },
   "solutions": {
     "sectionLabel": "Secteurs",
@@ -221,7 +526,7 @@
     "toastErrorDesc": "Veuillez réessayer ou nous écrire directement à xarka.tech@xarka.in"
   },
   "footer": {
-    "description": "XARKA AI Technologies crée une IA de niveau entreprise pour les opérations juridiques et les secteurs réglementés. Basée à Mumbai, en Inde.",
+    "description": "XARKA AI Technologies conçoit des jumeaux numériques, de la vision IA et des systèmes multi-agents sur une plateforme d’IA souveraine. Siège à Mumbai, Inde.",
     "platform": "Plate-forme",
     "product": "Produit",
     "company": "Entreprise",
@@ -237,7 +542,9 @@
       "resources": "Ressources",
       "demo": "Réserver un appel",
       "login": "Connexion",
-      "contact": "Contact"
+      "contact": "Contact",
+      "digitalTwins": "Jumeaux numériques",
+      "capabilities": "Capacités"
     }
   },
   "blog": {

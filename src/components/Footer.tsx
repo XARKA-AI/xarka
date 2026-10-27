@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Link, useLocation } from "react-router-dom";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 import { ChevronDown } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@/components/ui/collapsible";
@@ -78,6 +78,7 @@ const FooterLinkGroup = ({ title, links, defaultOpen = false, onNavClick }: Foot
 
 const Footer = () => {
   const location = useLocation();
+  const navigate = useNavigate();
   const { t } = useTranslation();
 
   const handleNavClick = (href: string) => {
@@ -86,12 +87,15 @@ const Footer = () => {
       if (location.pathname === "/") {
         document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
       } else {
-        window.location.href = href;
+        navigate(href);
       }
     }
   };
 
-  const platformLinks: FooterLink[] = [{ label: t("footer.links.platform"), href: "/#platform" }];
+  const platformLinks: FooterLink[] = [
+    { label: t("footer.links.digitalTwins"), href: "/#platform" },
+    { label: t("footer.links.capabilities"), href: "/#capabilities" },
+  ];
 
   const productLinks: FooterLink[] = [
     { label: t("footer.links.lawgicHub"), href: "/#product" },

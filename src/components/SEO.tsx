@@ -1,9 +1,9 @@
 import { Helmet } from "react-helmet-async";
 
-const SITE_URL = "https://xarkaai.com";
-const DEFAULT_TITLE = "Xarka | Enterprise Intelligence for Legal Operations";
+const SITE_URL = "https://www.xarka.in";
+const DEFAULT_TITLE = "Xarka | Digital Twins, Vision AI & Multi-Agent Systems";
 const DEFAULT_DESCRIPTION =
-  "Xarka delivers sovereign AI infrastructure and production-ready legal platforms for firms and in-house teams that require control, security, and measurable outcomes.";
+  "Xarka builds digital twins, vision AI and multi-agent systems on a sovereign AI stack, deployed in your environment for enterprises that need control, security and measurable outcomes.";
 const DEFAULT_IMAGE = `${SITE_URL}/xarka_logo.png`;
 
 type SEOProps = {

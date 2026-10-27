@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex" />
+<title>Digital twin preview | Xarka</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0a0f0e; overflow: hidden; }
+  #view { position: fixed; inset: 0; touch-action: none; }
+  #view canvas { display: block; width: 100%; height: 100%; cursor: grab; }
+  #view canvas:active { cursor: grabbing; }
+  #wait { position: fixed; inset: 0; display: grid; place-items: center; color: #6ee7b7; font: 500 12px/1 system-ui, sans-serif; letter-spacing: .2em; text-transform: uppercase; transition: opacity .4s; pointer-events: none; }
+  .ready #wait { opacity: 0; visibility: hidden; transition: opacity .4s, visibility 0s .4s; }
+  /* labels pinned to 3D points (positioned by js/mini.js) */
+  #labels { position: fixed; inset: 0; pointer-events: none; overflow: hidden; font: 500 11px/1.2 system-ui, sans-serif; }
+  .lbl { position: absolute; left: 0; top: 0; display: flex; align-items: center; gap: 6px; padding: 4px 8px; margin: -12px 0 0 -6px; border-radius: 999px; white-space: nowrap; color: #fff; background: rgba(10, 15, 14, .72); border: 1px solid rgba(255, 255, 255, .18); backdrop-filter: blur(6px); will-change: transform; }
+  .lbl i { width: 7px; height: 7px; border-radius: 50%; background: #34d399; flex: none; }
+  .lbl.warn i { background: #f59e0b; } .lbl.bad i { background: #ef4444; } .lbl.info i { background: #60a5fa; }
+  .lbl.bad { border-color: rgba(239, 68, 68, .6); } .lbl.warn { border-color: rgba(245, 158, 11, .55); }
+  .box { position: absolute; left: 0; top: 0; border: 1.5px solid #34d399; border-radius: 2px; will-change: transform; }
+  .box.bad { border-color: #ef4444; }
+  .box span { position: absolute; left: -1.5px; bottom: 100%; padding: 1px 4px; font: 600 10px/1.3 ui-monospace, monospace; color: #04130d; background: #34d399; white-space: nowrap; }
+  .box.bad span { color: #fff; background: #ef4444; }
+  /* the CCTV view (Vision AI): camera id, area and clock under the host's feature bar, a vignette and faint
+     scanlines, and a short dip to black on every cut between cameras */
+  #cctv { position: fixed; inset: 0; pointer-events: none; display: none; color: #fff; font: 600 11px/1 ui-monospace, monospace; letter-spacing: .06em; }
+  .cctv #cctv { display: block; }
+  #cctv::before { content: ""; position: absolute; inset: 0; box-shadow: inset 0 0 140px rgba(0, 0, 0, .7); background: repeating-linear-gradient(to bottom, rgba(255, 255, 255, .03) 0 1px, transparent 1px 3px); }
+  #cctv .bar { position: absolute; top: 58px; left: 14px; right: 14px; display: flex; justify-content: space-between; align-items: center; }
+  #cctv .cam, #cctv .time { display: flex; align-items: center; gap: 7px; padding: 5px 8px; border-radius: 3px; background: rgba(0, 0, 0, .55); text-transform: uppercase; }
+  #cctv .cam i { width: 7px; height: 7px; border-radius: 50%; background: #ef4444; animation: rec 1.2s steps(2) infinite; }
+  #cctv .cam em { font-style: normal; color: rgba(255, 255, 255, .7); }
+  @keyframes rec { 50% { opacity: .2; } }
+  #cctv .cut { position: absolute; inset: 0; background: #000; opacity: 0; }
+  #cctv .cut.on { animation: cut .35s ease-out; }
+  @keyframes cut { from { opacity: 1; } to { opacity: 0; } }
+</style>
+</head>
+<body>
+<div id="view"></div>
+<div id="labels"></div>
+<div id="cctv"><div class="cut"></div><div class="bar"><span class="cam"><i></i><b></b><em></em></span><span class="time"></span></div></div>
+<div id="wait">Building the twin…</div>
+<script type="module" src="mini.min.js"></script>
+</body>
+</html>

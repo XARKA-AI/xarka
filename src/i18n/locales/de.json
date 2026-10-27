@@ -8,7 +8,9 @@
     "resources": "Ressourcen",
     "contact": "Kontakt",
     "login": "Anmelden",
-    "bookDemo": "Gespräch buchen"
+    "bookDemo": "Gespräch buchen",
+    "digitalTwins": "Digitale Zwillinge",
+    "capabilities": "Fähigkeiten"
   },
   "hero": {
     "title": "Enterprise-Intelligenz für Rechtsabteilungen.",
@@ -24,46 +26,346 @@
   },
   "trust": {
     "ariaLabel": "Warum Teams Xarka wählen",
-    "heading": "Entwickelt für Souveränität, Sicherheit und Nachvollziehbarkeit",
-    "subtitle": "Xarka liefert Enterprise-KI-Infrastruktur und produktionsreife Rechtsplattformen für Organisationen, die bei Datenkontrolle, Compliance und langfristiger Eigentümerschaft keine Kompromisse eingehen können.",
+    "heading": "Digitale Zwillinge, Vision AI und Multi‑Agenten‑Systeme – auf Infrastruktur, die Sie kontrollieren",
+    "subtitle": "Xarka entwickelt KI, die sieht, simuliert und handelt, auf einem eigenen Modell-Stack und in Ihrer Umgebung bereitgestellt, damit Daten, Modelle und geistiges Eigentum unter Ihrer Kontrolle bleiben.",
     "label": "Das Vertrauen von Teams, die mit Xarka aufbauen",
     "logosAlt": "Partner- und Kundenlogos"
   },
-  "about": {
-    "sectionLabel": "Plattform",
-    "heading": "Drei Möglichkeiten zur Bereitstellung von Unternehmens-KI",
-    "subtitle": "Vom API-Zugriff bis zur vollständig eigenen On-Premise-Infrastruktur – wählen Sie das Engagement-Modell, das Ihrer Größe, Ihren Compliance-Anforderungen und Ihrer betrieblichen Reife entspricht.",
-    "keyHighlights": "Fähigkeiten",
-    "inference": {
-      "title": "Schlussfolgerung",
-      "def": "LLM-API-Zugriff",
-      "desc": "Stellen Sie über eine sichere API eine Verbindung zum proprietären Modell-Stack von Xarka her. Skalieren Sie die Nutzung, ohne Infrastruktur, Trainingspipelines oder Modelloperationen verwalten zu müssen.",
-      "f1": "Endpunkte mit geringer Latenz für Produktionsanwendungen.",
-      "f2": "Souveräner Datenhandling im Einklang mit den gesetzlichen Anforderungen.",
-      "f3": "Direkte Integration über REST- und gRPC-Schnittstellen.",
-      "f4": "Nutzungsbasierte Preisgestaltung ohne Vorabverpflichtung."
+  "digitalTwin": {
+    "sectionLabel": "Wo wir führend sind",
+    "heading": "Digitale Zwillinge der Orte, auf die es ankommt",
+    "subtitle": "Ein Live-Modell Ihres Standorts, gespeist von seinen eigenen Kameras, Sensoren und Leitsystemen. Testen Sie eine Änderung, proben Sie den Ernstfall oder erkennen Sie einen Ausfall früh im Zwilling, wo Fehler nichts kosten – und handeln Sie dann am realen Standort mit bereits bekanntem Ergebnis.",
+    "previewTitle": "Interaktive 3D-Vorschau eines digitalen Zwillings",
+    "previewLabel": "Live-3D-Vorschau",
+    "previewLoading": "Zwilling wird aufgebaut…",
+    "previewCta": "In 3D erkunden",
+    "previewHint": "Ziehen zum Drehen, scrollen zum Zoomen",
+    "bar": {
+      "overview": {
+        "label": "Übersicht",
+        "desc": "Demo-Gasaufbereitungsanlage, gebaut mit der Zwillings-Engine von Xarka"
+      },
+      "sensors": {
+        "label": "Live-Sensoren",
+        "desc": "Druck-, Füllstand-, Schwingungs- und Gaswerte aus dem Feld an jeder Anlage."
+      },
+      "vision": {
+        "label": "Vision-KI",
+        "desc": "CCTV-Analysen prüfen PSA und unsicheres Verhalten in Echtzeit, ohne zusätzliche Hardware."
+      },
+      "gas": {
+        "label": "Gasleck",
+        "desc": "Leck erkennen, Ausbreitung mit echtem Wind modellieren und den Sperrbereich in Sekunden räumen."
+      },
+      "fire": {
+        "label": "Brandbekämpfung",
+        "desc": "Feuer per Kamera erkannt, Sprühflutanlage ausgelöst und das Team zum Sammelplatz geführt."
+      },
+      "maintenance": {
+        "label": "Vorausschauende Wartung",
+        "desc": "Zustand rotierender Maschinen, Tage vor einem Ausfall vorhergesagt."
+      },
+      "permits": {
+        "label": "Arbeitsfreigaben",
+        "desc": "Jede aktive Freigabe und Abschaltung dort angezeigt, wo gearbeitet wird."
+      }
     },
-    "paas": {
-      "title": "PaaS",
-      "def": "Produktivität als Service",
-      "desc": "Speziell entwickelte Agenten-Workflows für definierte Geschäftsergebnisse. Wir entwerfen, implementieren, überwachen und optimieren – damit sich Ihre Teams auf Ergebnisse und nicht auf den Betrieb konzentrieren.",
-      "f1": "Auf Ihre Prozesse und Ihr Governance-Modell abgestimmte Arbeitsabläufe.",
-      "f2": "Verwaltete Bereitstellung mit Unternehmens-SLAs.",
-      "f3": "Kontinuierliche Überwachung und proaktive Reaktion auf Vorfälle.",
-      "f4": "Kontinuierliche Optimierung bei sich ändernden Anforderungen."
+    "fx": {
+      "helmet": "Helm",
+      "noHelmet": "kein Helm",
+      "camera": "CCTV · Vision-KI",
+      "leak": "H₂S-Leck erkannt · 48 ppm",
+      "zone": "Sperrbereich",
+      "fire": "Tankbrand · in 2 s erkannt",
+      "deluge": "Sprühflut an",
+      "muster": "Sammelplatz · 38/38 sicher",
+      "risk": "Expander K-301 · Lagerverschleiß · 78 % Ausfallrisiko in 9 Tagen",
+      "healthy": "Trockner D-302 · in Ordnung",
+      "hot": "Heißarbeitsfreigabe · aktiv",
+      "confined": "Enger Raum · Gasmessung OK",
+      "isolation": "Elektrische Abschaltung · LOTO",
+      "unitGsu": "Gassüßungsanlage",
+      "unitTanks": "Tanklager",
+      "unitPower": "Leitwarte · Schaltanlage · Fackel",
+      "unitLpg": "LPG-Rückgewinnung",
+      "unitSpheres": "LPG-Kugelbehälter",
+      "unitCooling": "Kühltürme",
+      "road": "Hauptstraße",
+      "route": "Fluchtweg · gegen den Wind"
     },
-    "bot": {
-      "title": "BOT",
-      "def": "Erstellen · Betreiben · Übertragen",
-      "desc": "Vollständige KI-Infrastruktur, die in Ihrer Umgebung bereitgestellt wird. Wir bauen und betreiben bis zur Übergabe – dann besitzt Ihr Team vollständig Modelle, Daten und IP.",
-      "f1": "Vor-Ort-Bereitstellung innerhalb Ihres Sicherheitsbereichs.",
-      "f2": "Vollständiges IP-Eigentum an Modellen, Datensätzen und Arbeitsabläufen.",
-      "f3": "Strukturierter Wissenstransfer für Ihre Engineering-Teams.",
-      "f4": "Keine anhaltende Lieferantenabhängigkeit nach der Übertragung."
-    }
+    "cases": {
+      "title": "Zwillinge im Einsatz",
+      "crowd": {
+        "label": "Sicherheit bei Menschenmengen",
+        "title": "Gedränge am Konzertabend in einer Arena",
+        "desc": "Die Hauptkonzertarena eines großen Festivalparks an einem Showabend, mit der Menge des Zwillings live. Unsere Crowd-Analytics zeigen, wo die Menge am dichtesten ist, zählen jede Person im Bild Bild für Bild und melden den Bereich vor der Bühne, sobald er seine sichere Grenze überschreitet.",
+        "cam": "Kamera 07 · live",
+        "total": "Personen im Bild",
+        "pit": "Bereich vor der Bühne",
+        "high": "über sicherer Grenze",
+        "low": "Niedrig",
+        "dense": "Dicht"
+      },
+      "welding": {
+        "label": "Fertigung",
+        "title": "Bildgestützt korrigiertes Roboterschweißen",
+        "desc": "Eine Kamera findet an jedem Bauteil die echte Schweißfuge, und der Roboter korrigiert seine Bahn vor dem Schweißen. Vollständig in einer simulierten Zelle in NVIDIA Isaac Sim gebaut, trainiert und validiert.",
+        "zoomLabel": "Nahtverfolgung · Zoom",
+        "accuracy": "Brenner auf der Naht",
+        "seam": "NAHT",
+        "arc": "BOGEN",
+        "tracking": "Naht wird verfolgt"
+      },
+      "solar": {
+        "label": "Solarzellenfertigung",
+        "title": "Ein TOPCon-Solarzellenwerk, gesteuert über seinen Zwilling",
+        "desc": "Alle 407 Prozessanlagen, 11 Linien und 137 Kameras des Werks in einem Live-Modell. Die Maschinenzustandsüberwachung macht aus einer driftenden Pumpe einen geplanten TPM-Auftrag, bevor sie eine Linie stoppt, und Vision AI prüft Reinraumkleidung und PSA auf jeder Kamera und protokolliert jeden Verstoß mit Zone, Zeit und Aufnahme.",
+        "cam": "CAM-L1-045 · PECVD-Bucht",
+        "healthView": "Maschinenzustand · Schnitt",
+        "flag": "Ohne Maske oder Haube · erkannt und protokolliert",
+        "legend": {
+          "ok": "Gesund",
+          "watch": "Beobachten",
+          "risk": "Gefährdet",
+          "pm": "Wartung"
+        },
+        "dashboards": "Werks-Dashboards",
+        "kpi": {
+          "oee": "Werks-OEE",
+          "compliance": "PSA-Einhaltung",
+          "events": "Ereignisse der Schicht",
+          "open": "Offen",
+          "pmComp": "PM-Erfüllung"
+        },
+        "oeeByLine": "OEE je Linie",
+        "atRisk": "Vorhergesagte Ausfälle",
+        "health": "Zustand",
+        "rul": "RUL",
+        "days": "{{n}} Tage",
+        "byType": "Ereignisse nach Art",
+        "type": {
+          "gown": "Reinraumkleidung",
+          "chem": "Chemie-PSA",
+          "zone": "Sperrbereich",
+          "tailgate": "Mitlaufen",
+          "run": "Rennen"
+        },
+        "kind": {
+          "health": "Zustand"
+        },
+        "simulated": "Simulierte Werksdaten",
+        "tab": {
+          "fleet": "TPM",
+          "tool": "Anlage",
+          "wo": "Auftrag",
+          "hse": "HSE"
+        },
+        "hud": {
+          "crit": "L05-PEF-02 · Maschinenzustand",
+          "pm": "L05-PEF-02 · geplante Wartung",
+          "cam2": "CAM-L1-032 · Nassbank"
+        },
+        "flagCrit": "Trockenpumpe fällt aus · Ausfall in 2 Tagen erwartet",
+        "flagPm": "Pumpentausch läuft · Umrüstung Linie 5",
+        "flag2": "Kein Gesichtsschutz an der Nassbank · erkannt und protokolliert",
+        "tool": {
+          "vib": "Vibration",
+          "vibUnit": "mm/s",
+          "limit": "Grenze",
+          "fdc": "FDC: Pumpenvibration über dem Grenzwert",
+          "pred": "Lagerverschleiß: Ausfall in 2 Tagen erwartet",
+          "spare": "Ersatz-Trockenpumpe im Lager reserviert",
+          "window": "Vor dem Ausfall tauschen",
+          "now": "jetzt"
+        },
+        "wo": {
+          "title": "Tausch der Trockenpumpe, L05-PEF-02",
+          "steps": {
+            "predicted": "Ausfall vom Zwilling vorhergesagt",
+            "spare": "Ersatzpumpe reserviert",
+            "slot": "In die Umrüstung von Linie 5 gelegt",
+            "approved": "Von der Instandhaltung freigegeben",
+            "swap": "Pumpentausch",
+            "back": "Anlage wieder in Produktion"
+          },
+          "forecast": "Wartung, nächste 14 Tage",
+          "fPlanned": "Geplant",
+          "fPredicted": "Prognose",
+          "done": "Abgeschlossen",
+          "eta": "Geplant {{t}}",
+          "downtime": "Stillstand",
+          "runToFail": "Bis zum Ausfall",
+          "today": "Heute"
+        },
+        "fleet": {
+          "mix": "Anlagenzustand · {{n}}",
+          "target": "Ziel {{n}} %"
+        },
+        "hse": {
+          "clear": "Alles in Ordnung",
+          "clearNote": "Keine offenen Verstöße auf allen Kameras",
+          "closedN": "{{n}} geschlossen",
+          "conf": "Konfidenz",
+          "notified": "Schichtleitung informiert",
+          "clip": "Clip gespeichert",
+          "rule": {
+            "gown": "Ohne Maske oder Haube",
+            "shield": "Ohne Gesichtsschutz an der Nassbank"
+          },
+          "gownZone": "PECVD-Bereich · Linie 1",
+          "shieldZone": "Nassbank · Linie 1"
+        }
+      },
+      "vikshan": {
+        "label": "Verteidigung · 360°-Sicht",
+        "title": "VIKSHAN-360: Rundumsicht für gepanzerte Fahrzeuge",
+        "desc": "Tages- und Wärmebildkameras rund um das Fahrzeug, fusioniert auf einer Edge-Einheit. Personen, Fahrzeuge, Drohnen und Hindernisse werden erkannt, vermessen und für den Kommandanten in einem 360°-Bild verortet, ohne toten Winkel. In der Simulation gezeigt.",
+        "mode": {
+          "cov": "Abdeckung · 360°",
+          "day": "Tageskamera · Erkennung",
+          "ir": "Wärmebild · Erkennung"
+        },
+        "contacts": "Kontakte"
+      },
+      "port": {
+        "label": "Häfen · Container-Tracking",
+        "title": "Ein Hafen-Zwilling, der jeden Container vom Schiff verfolgt",
+        "desc": "Kameras an den Containerbrücken verfolgen jeden Container vom Schiff bis zum Lkw darunter. Die Bildverarbeitung liest seine Nummer, prüft Plombe und Box auf Schäden, und jede Bewegung landet sofort im Yard-Plan des Zwillings.",
+        "cam": "STS-Brücke 04 · Kaikamera",
+        "tally": "Kran-Tally",
+        "size": "Größe · Typ",
+        "seal": "Plombe",
+        "sealOk": "Intakt",
+        "damage": "Schäden",
+        "damageNone": "Keine erkannt",
+        "move": "Bewegung",
+        "moveV": "Entladung · Bay 14",
+        "lifting": "Im Hub",
+        "logged": "Im Yard-Plan erfasst"
+      }
+    },
+    "features": [
+      {
+        "title": "Live-Datenabgleich",
+        "desc": "IoT-, DCS- und SCADA-Daten halten den Zwilling im Takt mit der realen Anlage."
+      },
+      {
+        "title": "Integrierte Vision-KI",
+        "desc": "Jede Kamera wird zum Sensor für Feuer, Gas, PSA und Menschenmengen."
+      },
+      {
+        "title": "Erst simulieren, dann handeln",
+        "desc": "Störfälle, Übungen und Was-wäre-wenn-Szenarien sicher im Zwilling durchspielen."
+      },
+      {
+        "title": "Läuft bei Ihnen vor Ort",
+        "desc": "Auf unserem souveränen Stack bereitgestellt, innerhalb Ihres Sicherheitsperimeters."
+      }
+    ],
+    "typesTitle": "Wo wir Zwillinge einsetzen",
+    "types": {
+      "industrial": {
+        "title": "Industrieanlagen & Sicherheitsinspektion",
+        "points": [
+          "Sicherheitsinspektionen und Arbeitsfreigaben",
+          "Simulation von Gasleck- und Brandszenarien",
+          "Erkennung von PSA-Verstößen und unsicherem Verhalten per CCTV"
+        ]
+      },
+      "manufacturing": {
+        "title": "Fertigung",
+        "points": [
+          "Linien- und Maschinenüberwachung",
+          "Vorausschauende Wartung",
+          "Durchsatz- und Qualitätsanalysen"
+        ]
+      },
+      "crowd": {
+        "title": "Sicherheit bei Menschenmengen",
+        "points": [
+          "Live-Personendichte und -ströme",
+          "Evakuierungs- und Routenplanung",
+          "Erkennung von und Reaktion auf Vorfälle"
+        ]
+      },
+      "more": {
+        "title": "Infrastruktur & mehr",
+        "points": [
+          "Anlagen- und Energieüberwachung",
+          "Zutritts- und Perimeterschutz",
+          "Individuelle Zwillinge auf Anfrage"
+        ]
+      }
+    },
+    "chapter": "Digitale Zwillinge"
+  },
+  "capabilities": {
+    "sectionLabel": "Fähigkeiten",
+    "heading": "Ein souveräner KI-Stack, viele Einsatzmöglichkeiten",
+    "subtitle": "Jede Fähigkeit läuft auf Xarkas eigenen Modellen und lässt sich in Ihrer Umgebung bereitstellen.",
+    "items": {
+      "vision": {
+        "title": "Vision-KI",
+        "desc": "Computer Vision, die vorhandene Kameras in Echtzeit-Detektoren für Sicherheit, Qualität und Schutz verwandelt.",
+        "points": [
+          "Erkennung von Feuer, Rauch und Gaswolken",
+          "Überwachung von PSA und unsicherem Verhalten",
+          "Prüfung auf Defekte und Anomalien"
+        ]
+      },
+      "agents": {
+        "title": "Multi-Agenten-KI-Systeme",
+        "desc": "Teams von KI-Agenten, die über Ihre Tools und Abläufe hinweg planen, koordinieren und handeln, mit Menschen in der Kontrolle.",
+        "points": [
+          "Autonome Workflow-Orchestrierung",
+          "Tool- und Systemintegrationen",
+          "Menschliche Freigabe und Audit-Trails"
+        ]
+      },
+      "llm": {
+        "title": "Souveräne LLMs & API",
+        "desc": "Xarkas eigene Sprachmodelle über eine sichere API oder vollständig vor Ort, ohne Abhängigkeit von ausländischen Modellen.",
+        "points": [
+          "Inferenz-Endpunkte mit niedriger Latenz",
+          "On-Premise- und Air-Gap-Bereitstellung",
+          "Feinabstimmung auf Ihren Daten"
+        ]
+      },
+      "documents": {
+        "title": "Dokumentenintelligenz",
+        "desc": "Verträge, Formulare, Berichte und Akten im Unternehmensmaßstab lesen, auswerten und verstehen.",
+        "points": [
+          "OCR für gescannte und handschriftliche Texte",
+          "Extraktion von Klauseln und Feldern",
+          "Suche und Zusammenfassung"
+        ]
+      },
+      "predictive": {
+        "title": "Prädiktive Analytik",
+        "desc": "Ausfälle, Nachfrage und Risiken aus Betriebsdaten vorhersagen, bevor sie das Geschäft beeinträchtigen.",
+        "points": [
+          "Vorausschauende Wartung",
+          "Anomalie- und Risikoerkennung",
+          "Nachfrage- und Kapazitätsprognosen"
+        ]
+      },
+      "voice": {
+        "title": "Sprach- & Konversations-KI",
+        "desc": "Natürliche Sprach- und Chat-Assistenten für Kunden und Außendienstteams, in indischen und internationalen Sprachen.",
+        "points": [
+          "Mehrsprachige Sprachagenten",
+          "Automatisierung im Kundenservice",
+          "Freihändige Assistenten für den Außendienst"
+        ]
+      }
+    },
+    "moreTitle": "Sie brauchen etwas anderes?",
+    "moreDesc": "Wir entwickeln individuelle KI-Systeme für Probleme, die in keine Vorlage passen.",
+    "moreCta": "Gespräch buchen",
+    "chapter": "Vision AI, souveräne LLMs und mehr"
   },
   "product": {
-    "sectionLabel": "Produkt",
+    "sectionLabel": "Fallstudie",
     "heading": "LawgicHub",
     "subtitle": "Eine Legal-Intelligence-Plattform für Recherchen, Entwürfe und anspruchsvolle Arbeitsabläufe – bei denen es auf Genauigkeit, Überprüfbarkeit und Geschwindigkeit ankommt.",
     "stat1Label": "Fälle bearbeitet",
@@ -71,13 +373,16 @@
     "stat3Label": "Zeitersparnis bei der Recherche",
     "stat4Label": "Kosteneffizienz",
     "visitBtn": "Besuchen Sie LawgicHub",
+    "visitLinkLabel": "Öffnen",
     "imageAltDesktop": "LawgicHub-Plattform auf dem Desktop",
     "imageAltMobile": "LawgicHub-Plattform auf Mobilgeräten",
     "practiceSurface": {
       "eyebrow": "Arbeitsoberfläche",
       "heading": "Gebaut für die Realität von Rechtsstreitigkeiten",
       "subtitle": "Entwürfe, Urteile, Gerichtshinweise und Kalender in einem Arbeitsbereich, damit der Kontext von der Recherche bis zur Einreichung erhalten bleibt."
-    }
+    },
+    "chapter": "Multi-Agenten-Systeme",
+    "agentsDesc": "Unsere Multi-Agenten-Systeme im Einsatz: eine Legal-Intelligence-Plattform, auf der KI-Agenten gemeinsam recherchieren, entwerfen und gegenprüfen – gebaut für kritische Arbeit, bei der Genauigkeit, Nachvollziehbarkeit und Tempo zählen."
   },
   "solutions": {
     "sectionLabel": "Branchen",
@@ -221,7 +526,7 @@
     "toastErrorDesc": "Bitte versuchen Sie es erneut oder schreiben Sie direkt an xarka.tech@xarka.in"
   },
   "footer": {
-    "description": "XARKA AI Technologies entwickelt Enterprise-KI für Rechtsoperationen und regulierte Branchen. Hauptsitz in Mumbai, Indien.",
+    "description": "XARKA AI Technologies entwickelt digitale Zwillinge, Vision-KI und Multi-Agenten-Systeme auf einem souveränen KI-Stack. Hauptsitz in Mumbai, Indien.",
     "platform": "Plattform",
     "product": "Produkt",
     "company": "Unternehmen",
@@ -237,7 +542,9 @@
       "resources": "Ressourcen",
       "demo": "Gespräch buchen",
       "login": "Anmelden",
-      "contact": "Kontakt"
+      "contact": "Kontakt",
+      "digitalTwins": "Digitale Zwillinge",
+      "capabilities": "Fähigkeiten"
     }
   },
   "blog": {
