@@ -74,6 +74,10 @@
       "destination": "/api/contact"
     },
     {
+      "source": "/api/careers",
+      "destination": "/api/careers"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }
