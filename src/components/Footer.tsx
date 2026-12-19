@@ -104,6 +104,7 @@ const Footer = () => {
 
   const companyLinks: FooterLink[] = [
     { label: t("footer.links.resources"), href: "/blog" },
+    { label: t("footer.links.careers"), href: "/careers" },
     { label: t("footer.links.demo"), href: "/#contact" },
     { label: t("footer.links.login"), href: "/login" },
     { label: t("footer.links.contact"), href: "/contact" },

@@ -30,7 +30,10 @@ const Navbar = () => {
     { labelKey: "nav.resources", href: "/blog" },
   ];
 
-  const navItems = leftNavItems;
+  // The left group is already full at 1024px, so Careers sits on the right on desktop.
+  const careersNavItem = { labelKey: "nav.careers", href: "/careers" };
+
+  const navItems = [...leftNavItems, careersNavItem];
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8);
@@ -144,6 +147,7 @@ const Navbar = () => {
         </Link>
 
         <div className="hidden items-center justify-end gap-7 lg:col-start-3 lg:row-start-1 lg:flex">
+          {renderNavItem(careersNavItem)}
           <DropdownMenu>
             <DropdownMenuTrigger asChild>
               <Button
