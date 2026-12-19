@@ -120,20 +120,12 @@ const Footer = () => {
           <div className="lg:col-span-4">
             <Link to="/" className="mb-5 inline-flex items-center gap-2.5" aria-label="Xarka home">
               <img
-                src="/xarka-icon-logo.png"
+                src="/xarka-logo.png"
                 alt=""
-                className="h-8 w-auto invert dark:hidden sm:h-9"
-                aria-hidden="true"
+                width={704}
+                height={96}
+                className="h-6 w-auto invert dark:invert-0"
               />
-              <img
-                src="/xarka-icon-logo.png"
-                alt=""
-                className="hidden h-8 w-auto dark:block sm:h-9"
-                aria-hidden="true"
-              />
-              <span className="text-base font-semibold uppercase tracking-[0.14em] text-foreground sm:text-lg">
-                XARKA
-              </span>
             </Link>
             <p className="max-w-sm text-sm font-light leading-relaxed text-muted-foreground">
               {t("footer.description")}

@@ -27,10 +27,9 @@ const Navbar = () => {
     { labelKey: "nav.digitalTwins", href: "/#platform" },
     { labelKey: "nav.capabilities", href: "/#capabilities" },
     { labelKey: "nav.industries", href: "/#solutions" },
-    { labelKey: "nav.resources", href: "/blog" },
   ];
 
-  // The left group is already full at 1024px, so Careers sits on the right on desktop.
+  // Careers sits on the right on desktop, beside the language picker.
   const careersNavItem = { labelKey: "nav.careers", href: "/careers" };
 
   const navItems = [...leftNavItems, careersNavItem];
@@ -118,32 +117,13 @@ const Navbar = () => {
           onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
           aria-label="Xarka home"
         >
-          {overlay ? (
-            <img src="/xarka-icon-logo.png" alt="" className="h-8 w-auto sm:h-9" aria-hidden="true" />
-          ) : (
-            <>
-              <img
-                src="/xarka-icon-logo.png"
-                alt=""
-                className="h-8 w-auto invert dark:hidden sm:h-9"
-                aria-hidden="true"
-              />
-              <img
-                src="/xarka-icon-logo.png"
-                alt=""
-                className="hidden h-8 w-auto dark:block sm:h-9"
-                aria-hidden="true"
-              />
-            </>
-          )}
-          <span
-            className={cn(
-              "text-base font-semibold uppercase tracking-[0.14em] sm:text-lg",
-              overlay ? "text-white" : "text-foreground",
-            )}
-          >
-            XARKA
-          </span>
+          <img
+            src="/xarka-logo.png"
+            alt=""
+            width={704}
+            height={96}
+            className={cn("h-5 w-auto xl:h-6", !overlay && "invert dark:invert-0")}
+          />
         </Link>
 
         <div className="hidden items-center justify-end gap-7 lg:col-start-3 lg:row-start-1 lg:flex">
