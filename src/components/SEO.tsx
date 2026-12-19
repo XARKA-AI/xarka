@@ -4,7 +4,7 @@ const SITE_URL = "https://www.xarka.in";
 const DEFAULT_TITLE = "Xarka | Digital Twins, Vision AI & Multi-Agent Systems";
 const DEFAULT_DESCRIPTION =
   "Xarka builds digital twins, vision AI and multi-agent systems on a sovereign AI stack, deployed in your environment for enterprises that need control, security and measurable outcomes.";
-const DEFAULT_IMAGE = `${SITE_URL}/xarka_logo.png`;
+const DEFAULT_IMAGE = `${SITE_URL}/xarka-share.png`;
 
 type SEOProps = {
   title?: string;
